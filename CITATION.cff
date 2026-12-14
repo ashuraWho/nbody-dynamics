@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software by its commit identifier and cite the original sources listed in the README separately."
+title: "Gravitational N-body dynamics"
+type: software
+authors:
+  - family-names: Anzellotti
+    given-names: Emanuele
+    orcid: "https://orcid.org/0009-0001-3976-3801"
+repository-code: "https://github.com/ashuraWho/nbody-dynamics"
+abstract: "A C++17 leapfrog integrator with optional OpenMP, binary-orbit convergence tests and energy diagnostics."
